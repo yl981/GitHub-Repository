@@ -1,3 +1,124 @@
-git config --global user.name "Chetan Singh"
+Command Prompt
 
+git config --global user.name "Chetan Singh"
 git config --global user.email "singhchetan4411@gmail.com"
+
+git Command in vs code
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main|MERGING)
+$ git init
+Reinitialized existing Git repository in D:/GitHub Repository/.git/
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main|MERGING)
+$ git add README.md
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main|MERGING)
+$ git commit -m "first commit"
+[main a3cfb33] first commit
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git branch -M main
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git remote add origin https://github.com/yl981/GitHub-Repository.git
+error: remote origin already exists.
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git push -u origin main
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (8/8), 819 bytes | 819.00 KiB/s, done.
+Total 8 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), done.
+To https://github.com/yl981/GitHub-Repository
+   29af6bb..a3cfb33  main -> main
+branch 'main' set up to track 'origin/main'.
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git remote add origin https://github.com/yl981/GitHub-Repository.git
+error: remote origin already exists.
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git branch -M main
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git push -u origin main
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git branch feature1
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git branch
+  feature1
+* main
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git switch feature1
+Switched to branch 'feature1'
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (feature1)
+$ git add .
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (feature1)
+$ git commit -m "add feature1"
+[feature1 791a34f] add feature1
+ 2 files changed, 3 insertions(+)
+ create mode 100644 demo1.txt
+ create mode 100644 gitignore
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (feature1)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git push -u origin branch1
+error: src refspec branch1 does not match any
+error: failed to push some refs to 'https://github.com/yl981/GitHub-Repository'
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git switch feature1
+Switched to branch 'feature1'
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (feature1)
+$ git push -u origin feature1
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 426 bytes | 426.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: 
+remote: Create a pull request for 'feature1' on GitHub by visiting:
+remote:      https://github.com/yl981/GitHub-Repository/pull/new/feature1
+remote: 
+To https://github.com/yl981/GitHub-Repository
+ * [new branch]      feature1 -> feature1
+branch 'feature1' set up to track 'origin/feature1'.
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (feature1)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git merge feature1
+Updating a3cfb33..791a34f
+Fast-forward
+ demo1.txt | 3 +++
+ gitignore | 0
+ 2 files changed, 3 insertions(+)
+ create mode 100644 demo1.txt
+ create mode 100644 gitignore
+
+
+branch created and switch to branch Automatically 
+
+Goldi Singh@LAPTOP-KEQQ3N1O MINGW64 /d/GitHub Repository (main)
+$ git switch -c feature2
+Switched to a new branch 'feature2'
+
